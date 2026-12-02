@@ -133,6 +133,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (urlParams.get('verified') === 'true') {
         UI.alert("Your account has been successfully verified. You can now log in.", "Success");
         window.history.replaceState({}, document.title, window.location.pathname);
+    } else if (urlParams.get('verified') === 'false') {
+        UI.alert("This verification link is invalid or has already been used.", "Error");
+        window.history.replaceState({}, document.title, window.location.pathname);
     }
 });
 

@@ -403,7 +403,7 @@ class ProxyHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
             if not AUTO_VERIFY:
                 DEMO["verification_index"][vtoken] = uid
                 print(f"[demo] verification link for {email}: "
-                      f"http://localhost:{PORT}/api/auth/verify?token={vtoken}", flush=True)
+                      f"http://localhost:{PORT}/verify?token={vtoken}", flush=True)
             return self._send_json(201, {
                 "message": "Account created successfully! Please check your email to verify your account."})
 

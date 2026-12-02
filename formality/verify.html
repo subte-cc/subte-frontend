@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="no-referrer" name="referrer" />
+    <meta content="noindex, nofollow" name="robots" />
+    <link href="/assets/css/styles.css" rel="stylesheet" />
+    <link href="/assets/css/ui.css" rel="stylesheet" />
+    <title>subte.cc - Verify your email</title>
+    <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+    <meta content="subte.cc - Dynamic DNS for everyone. Free as in freedom and beer." name="description" />
+    <meta content="subte.cc, dynamic dns, ddns, free dns, open source, privacy" name="keywords" />
+    <meta content="subte.cc" name="author" />
+    <meta content="subte.cc" property="og:title" />
+    <meta content="subte.cc - Dynamic DNS for everyone. Free as in freedom and beer." property="og:description" />
+    <meta content="website" property="og:type" />
+    <meta content="https://subte.cc/assets/img/opengraph.png" property="og:image" />
+    <meta content="image/png" property="og:image:type" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta content="summary_large_image" property="twitter:card" />
+</head>
+
+<body>
+    <header>
+        <div class="header-left">
+            <a href="/"><img class="logo" src="/assets/img/branding.svg" /></a>
+            <button class="mobile-menu-btn" onclick="document.querySelector('header').classList.toggle('nav-open')">
+                <svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24">
+                    <line x1="3" x2="21" y1="12" y2="12"></line>
+                    <line x1="3" x2="21" y1="6" y2="6"></line>
+                    <line x1="3" x2="21" y1="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="/docs"><button>Docs</button></a>
+                <a href="/news"><button>News</button></a>
+                <a href="/about"><button>About</button></a>
+            </div>
+        </div>
+        <div class="header-right">
+            <a id="nav-dashboard" href="/dashboard" style="display: none;"><button class="btn-dash">Dashboard</button></a>
+            <a id="nav-login" href="/login"><button class="btn-dash">Login</button></a>
+        </div>
+    </header>
+    <div class="auth-container">
+        <div class="auth-card">
+            <h2 style="margin-top: 0;">Verify your email</h2>
+            <p style="margin-bottom: 1rem; color: var(--text-secondary);">
+                Click the button below to confirm your email address and activate your subte.cc account.
+            </p>
+            <p id="verify-message" style="display: none; margin-bottom: 1rem; color: #ff5555;"></p>
+            <button class="btn-primary" id="verify-btn" type="button" disabled>
+                Verify account
+            </button>
+            <div class="auth-footer">
+                Already verified? <a href="/login" style="color: var(--accent); font-weight: 600;">Go to login</a>
+            </div>
+        </div>
+    </div>
+    <script src="/assets/js/helpers.js"></script>
+    <script src="/assets/js/verify.js" type="module"></script>
+</body>
+
+</html>
